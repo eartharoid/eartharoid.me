@@ -141,7 +141,7 @@ Websites I have worked on, although not necessarily completely made by me.
 
 - [christmascountdown.live](https://christmascoutdown.live) - my first website using a framework (Vue, now Svelte)
 - [illusionthe.dev](https://www.illusionthe.dev) - my first website commission
-- [left4craft.org](https://www.left4craft.org) - Nextjs and tailwind
+- [left4craft.com](https://www.left4craft.com) - Nextjs and tailwind
 - [eartharoid.me](https://eartharoid.me) - my personal website, you're looking at it right now, made with Hugo
 - [blog.muetab.com](https://blog.muetab.com) - another Hugo website
 
