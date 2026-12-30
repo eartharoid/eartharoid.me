@@ -5,23 +5,23 @@ draft: false
 description: 'A small community Minecraft server with survival, creative, and more.'
 weight: 10
 logo: '/cdn-cgi/image/height=256/https://static.eartharoid.me/x/2025/10/566.png'
-hero: 'https://www.left4craft.org/images/avalon-sunset.webp'
+hero: 'https://www.left4craft.com/images/avalon-sunset.webp'
 images:
   - '/cdn-cgi/image/height=256/https://static.eartharoid.me/x/2025/10/566.png'
-  - 'https://www.left4craft.org/images/avalon-sunset.webp'
+  - 'https://www.left4craft.com/images/avalon-sunset.webp'
 tags:
     - 'node.js'
     - 'java'
 links:
   - name: 'Website'
     icon: 'fas fa-home'
-    url: 'https://www.left4craft.org/'
+    url: 'https://www.left4craft.com/'
   - name: 'GitHub'
     icon: 'fab fa-github'
     url: 'https://github.com/left4craft/'
   - name: 'Discord'
     icon: 'fab fa-discord'
-    url: 'https://discord.left4craft.org/'
+    url: 'https://l4c.link/discord'
 skills:
   - 'Node.JS'
   - 'Java'
